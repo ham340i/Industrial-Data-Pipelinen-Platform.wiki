@@ -30,3 +30,12 @@ GitHub Project board: pending creation and sharing with **moar82**. See [setup i
 ## Documentation revision
 
 Documentation links use the published Release 1 planning revision `0caf6f9` while [PR #3](https://github.com/ham340i/Industrial-Data-Pipelinen-Platform/pull/3) awaits merge into `main`. They describe plans and repository tooling; application implementation and stakeholder acceptance remain pending.
+
+
+***
+
+## Grades
+
+[Grades](https://liveconcordia.sharepoint.com/:x:/t/SOEN490CapstoneF26-W27/IQAPHqPH-wIYQqK2s1X4sR3rAUimU0rXBogt2N6C85UG9hY?e=bL8okk)
+
+You need to log in with your Concordia credentials
